@@ -22,6 +22,7 @@ else:
 ```
 
 ## Output
+<img width="685" height="71" alt="Screenshot 2026-12-20 165614" src="https://github.com/user-attachments/assets/f8275aa3-e02f-4d17-beb5-06ffd7017df0" />
 
 ## Result
 Thus,the given program executed Successfully.

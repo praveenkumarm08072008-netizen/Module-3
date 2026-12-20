@@ -15,6 +15,7 @@ total = sum(a)
 print(total)
 ```
 ## Output
+<img width="670" height="57" alt="Screenshot 2026-12-20 165519" src="https://github.com/user-attachments/assets/3106b0f9-3964-4ca7-8ca1-e879050c458b" />
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.

@@ -24,6 +24,8 @@ for i in items:
 print(l1)
 ```
 ## Output
+<img width="677" height="62" alt="Screenshot 2026-12-20 165537" src="https://github.com/user-attachments/assets/ab8c8f62-fc92-4493-80e0-3251940d1fcf" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.

@@ -29,6 +29,8 @@ print(remove(s, n))
 
 
 ## Output
+<img width="680" height="113" alt="Screenshot 2026-12-20 165558" src="https://github.com/user-attachments/assets/ce5f012b-6d0d-4e5f-813e-a00eb9fd0599" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
